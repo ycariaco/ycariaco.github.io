@@ -27,6 +27,10 @@ nav_order: 7
       <p>
         Congratulations to Elisabeth Mouge, one of the awardees for best poster presentation at the 8th CERMO-FC Annual Symposium (2026 edition), held November 19–20, 2026!
       </p>
+      <img src="/assets/img/news/cermo-2026-poster-award.jpg" alt="Best poster presentation awardees on stage at the 8th CERMO-FC Annual Symposium" style="display: block; width: 100%; max-width: 640px; margin-top: 14px; border-radius: 8px;">
+      <p style="margin-top: 6px; font-size: 0.85rem; opacity: 0.75;">
+        Best poster presentation awardees at the 8th CERMO-FC Annual Symposium.
+      </p>
     </div>
   </div>
 

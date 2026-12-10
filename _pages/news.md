@@ -11,6 +11,26 @@ nav_order: 7
 <div class="news-container">
 
   <div class="news-item">
+    <div class="news-date">January 2027</div>
+    <div class="news-content">
+      <h3>Mounia Starts Her Master's</h3>
+      <p>
+        Mounia Saaiou begins her Master's in Biochemistry at UQAM. Welcome, Mounia!
+      </p>
+    </div>
+  </div>
+
+  <div class="news-item">
+    <div class="news-date">November 2026</div>
+    <div class="news-content">
+      <h3>Elisabeth Wins a Best Poster Presentation Award</h3>
+      <p>
+        Congratulations to Elisabeth Mouge, one of the awardees for best poster presentation at the 8th CERMO-FC Annual Symposium (2026 edition), held November 19–20, 2026!
+      </p>
+    </div>
+  </div>
+
+  <div class="news-item">
     <div class="news-date">September 2026</div>
     <div class="news-content">
       <h3>Elisabeth Starts Her Master's</h3>

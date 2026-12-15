@@ -143,9 +143,11 @@ function publicationOrganSvg(type, color, preprint = false) {
         <path d="M13 27C17 28 18 33 14 36C10 39 6 35 7 31C8 28 10 26 13 27ZM51 27C47 28 46 33 50 36C54 39 58 35 57 31C56 28 54 26 51 27Z"/>
         <path d="M26 23C29 21 34 21 37 23" class="shine"/>`,
       muscle: `
-        <path d="M20 10C23 5 34 5 37 10C39 15 37 20 32 21C29 26 29 30 30 35C33 26 42 22 49 27C56 32 60 41 60 52C52 59 43 56 36 56C25 59 11 58 8 50C7 40 13 29 18 21C15 17 16 12 20 10Z"/>
-        <path d="M18 21C22 23 28 23 32 21M25 11C24 14 25 16 27 17M31 11C30 14 31 16 33 17M30 35C29 40 32 43 37 43M36 56C43 55 49 51 51 45" fill="none" stroke-width="1.9"/>
-        <path d="M13 43C14 36 17 31 20 27M39 29C43 27 47 29 50 32" class="shine"/>`,
+        <path d="M6 58L17 47M47 17L58 6" fill="none" stroke-width="8.2"/>
+        <path d="M6 58L17 47M47 17L58 6" fill="none" stroke="${pale}" stroke-width="4.4"/>
+        <path d="M13 51C8 33 26 9 51 13C56 35 37 56 13 51Z"/>
+        <g fill="none" stroke-width="1.8"><path d="M18 46C17 34 29 20 45 18M19 46C25 37 36 26 46 19M20 47C31 46 45 35 47 20"/></g>
+        <path d="M16 37C18 29 24 22 31 18" class="shine"/>`,
       cell: `
         <path d="M29 8C36 6 39 11 45 13C53 15 57 23 55 30C54 36 59 41 52 48C46 54 39 52 33 56C25 60 20 53 14 49C8 45 7 37 9 30C11 23 8 18 15 13C19 10 24 10 29 8Z"/>
         <path d="M35 23C42 25 44 33 40 38C36 43 27 43 23 37C19 31 23 24 28 23C30 22 33 22 35 23Z" fill="${outline}" fill-opacity=".18" stroke-width="1.8"/>
@@ -160,7 +162,7 @@ function publicationOrganSvg(type, color, preprint = false) {
       liver: "M9 26C7 21 16 17 25 16C37 13 49 16 53 20C47 23 40 21 33 27C25 32 16 33 9 31Z",
       kidney: "M13 30C13 18 21 10 30 11C36 11 40 16 38 21C33 19 30 22 26 26C21 30 17 32 13 30Z",
       uterus: "M25 26C25 21 39 21 39 26C40 29 38 32 36 33C32 30 29 31 26 33C25 30 24 28 25 26Z",
-      muscle: "M33 37C35 28 43 25 48 29C53 32 56 37 57 42C50 37 41 41 33 37Z",
+      muscle: "M13 41C12 29 28 13 46 15C38 20 25 28 13 41Z",
       cell: "M13 26C12 18 19 14 25 14C32 10 37 15 43 17C47 18 51 22 51 26C41 22 36 30 28 27C21 24 17 30 13 26Z",
     };
     const chosenType = Object.prototype.hasOwnProperty.call(organs, type) ? type : "cell";

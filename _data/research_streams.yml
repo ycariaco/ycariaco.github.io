@@ -1,14 +1,15 @@
 nodes:
-  - id: metabolic
-    label: "Metabolic stress"
-    group: exposure
-    x: 100
-    y: 90
-    r: 30
-    icon: "/assets/img/research/icon-metabolic.svg"
-    icon_size: 50
-    url: "/research/metabolic/"
-    desc: "Metabolic dysregulation and weight-loss drugs reshape placental energetics and signaling."
+  # HIDDEN for now (restore by uncommenting this node and its link below):
+  # - id: metabolic
+  #   label: "Metabolic stress"
+  #   group: exposure
+  #   x: 100
+  #   y: 90
+  #   r: 30
+  #   icon: "/assets/img/research/icon-metabolic.svg"
+  #   icon_size: 50
+  #   url: "/research/metabolic/"
+  #   desc: "Metabolic dysregulation and weight-loss drugs reshape placental energetics and signaling."
 
   - id: psychoactive
     label: "Psychoactive drugs"
@@ -32,16 +33,17 @@ nodes:
     url: "/research/environmental/"
     desc: "Microplastics and pollutants disrupt placental barrier and endocrine function."
 
-  - id: infectious
-    label: "Infectious diseases"
-    group: exposure
-    x: 100
-    y: 330
-    r: 30
-    icon: "/assets/img/research/icon-infectious.svg"
-    icon_size: 50
-    url: "/research/infectious/"
-    desc: "Protozoan infections drive inflammatory programming in pregnancy."
+  # HIDDEN for now (restore by uncommenting this node and its link below):
+  # - id: infectious
+  #   label: "Infectious diseases"
+  #   group: exposure
+  #   x: 100
+  #   y: 330
+  #   r: 30
+  #   icon: "/assets/img/research/icon-infectious.svg"
+  #   icon_size: 50
+  #   url: "/research/infectious/"
+  #   desc: "Protozoan infections drive inflammatory programming in pregnancy."
 
   - id: placenta
     label: "Placenta health / fetal development"
@@ -116,14 +118,14 @@ nodes:
     desc: "AI-driven integration links exposures to outcomes across scales."
 
 links:
-  - from: metabolic
-    to: placenta
+  # - from: metabolic
+  #   to: placenta
   - from: psychoactive
     to: placenta
   - from: environmental
     to: placenta
-  - from: infectious
-    to: placenta
+  # - from: infectious
+  #   to: placenta
 
   - from: placenta
     to: pathomics

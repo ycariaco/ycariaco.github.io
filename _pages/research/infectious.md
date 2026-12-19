@@ -3,6 +3,7 @@ layout: page
 title: Infectious diseases
 permalink: /research/infectious/
 nav: false
+published: false
 ---
 
 {% include research_page.liquid %}

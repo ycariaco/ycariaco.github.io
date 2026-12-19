@@ -3,6 +3,7 @@ layout: page
 title: Metabolic stress
 permalink: /research/metabolic/
 nav: false
+published: false
 ---
 
 {% include research_page.liquid %}

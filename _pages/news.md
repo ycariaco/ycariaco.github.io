@@ -11,6 +11,16 @@ nav_order: 7
 <div class="news-container">
 
   <div class="news-item">
+    <div class="news-date">January 2027</div>
+    <div class="news-content">
+      <h3>Mounia Starts Her Master's</h3>
+      <p>
+        Mounia Saaiou begins her Master's in Biochemistry at UQAM. Welcome, Mounia!
+      </p>
+    </div>
+  </div>
+
+  <div class="news-item">
     <div class="news-date">December 2026</div>
     <div class="news-content">
       <h3>Noël Cookie Decorating</h3>
@@ -25,16 +35,6 @@ nav_order: 7
           <img src="/assets/img/news/noel-cookies-2026-tray.jpg" alt="Tray of decorated cookies: a placenta with umbilical cord and vessels, a snowman, a polar bear, two Christmas trees and a snowflake" style="width: 100%; height: 100%; object-fit: cover; display: block; object-position: center top;">
         </div>
       </div>
-    </div>
-  </div>
-
-  <div class="news-item">
-    <div class="news-date">January 2027</div>
-    <div class="news-content">
-      <h3>Mounia Starts Her Master's</h3>
-      <p>
-        Mounia Saaiou begins her Master's in Biochemistry at UQAM. Welcome, Mounia!
-      </p>
     </div>
   </div>
 

@@ -18,18 +18,12 @@ nav_order: 7
         The lab closed out the year decorating Christmas cookies together. Snowmen, trees, snowflakes &mdash; and, inevitably, a placenta.
       </p>
       <div style="display: flex; flex-wrap: wrap; gap: 14px; margin-top: 14px;">
-        <figure style="flex: 1 1 280px; margin: 0;">
-          <img src="/assets/img/news/noel-cookies-2026-team.jpg" alt="Three lab members seated at a table with a tray of decorated Christmas cookies" style="display: block; width: 100%; border-radius: 8px;">
-          <figcaption style="margin-top: 6px; font-size: 0.85rem; opacity: 0.75;">
-            The Cariaco Lab at the end-of-year cookie decorating.
-          </figcaption>
-        </figure>
-        <figure style="flex: 1 1 280px; margin: 0;">
-          <img src="/assets/img/news/noel-cookies-2026-tray.jpg" alt="Tray of decorated cookies: a placenta with umbilical cord and vessels, a snowman, a polar bear, two Christmas trees and a snowflake" style="display: block; width: 100%; border-radius: 8px;">
-          <figcaption style="margin-top: 6px; font-size: 0.85rem; opacity: 0.75;">
-            Top left: a placenta, complete with umbilical cord and chorionic vessels.
-          </figcaption>
-        </figure>
+        <div style="flex: 1 1 260px; min-width: 0; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 8px;">
+          <img src="/assets/img/news/noel-cookies-2026-team.jpg" alt="Three lab members seated at a table with a tray of decorated Christmas cookies" style="width: 100%; height: 100%; object-fit: cover; display: block; object-position: center;">
+        </div>
+        <div style="flex: 1 1 260px; min-width: 0; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 8px;">
+          <img src="/assets/img/news/noel-cookies-2026-tray.jpg" alt="Tray of decorated cookies: a placenta with umbilical cord and vessels, a snowman, a polar bear, two Christmas trees and a snowflake" style="width: 100%; height: 100%; object-fit: cover; display: block; object-position: center top;">
+        </div>
       </div>
     </div>
   </div>

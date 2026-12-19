@@ -21,6 +21,30 @@ nav_order: 7
   </div>
 
   <div class="news-item">
+    <div class="news-date">December 2026</div>
+    <div class="news-content">
+      <h3>Noël Cookie Decorating</h3>
+      <p>
+        The lab closed out the year decorating Christmas cookies together. Snowmen, trees, snowflakes &mdash; and, inevitably, a placenta.
+      </p>
+      <div style="display: flex; flex-wrap: wrap; gap: 14px; margin-top: 14px;">
+        <figure style="flex: 1 1 280px; margin: 0;">
+          <img src="/assets/img/news/noel-cookies-2026-team.jpg" alt="Three lab members seated at a table with a tray of decorated Christmas cookies" style="display: block; width: 100%; border-radius: 8px;">
+          <figcaption style="margin-top: 6px; font-size: 0.85rem; opacity: 0.75;">
+            The Cariaco Lab at the end-of-year cookie decorating.
+          </figcaption>
+        </figure>
+        <figure style="flex: 1 1 280px; margin: 0;">
+          <img src="/assets/img/news/noel-cookies-2026-tray.jpg" alt="Tray of decorated cookies: a placenta with umbilical cord and vessels, a snowman, a polar bear, two Christmas trees and a snowflake" style="display: block; width: 100%; border-radius: 8px;">
+          <figcaption style="margin-top: 6px; font-size: 0.85rem; opacity: 0.75;">
+            Top left: a placenta, complete with umbilical cord and chorionic vessels.
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+
+  <div class="news-item">
     <div class="news-date">November 2026</div>
     <div class="news-content">
       <h3>Elisabeth Wins a Best Poster Presentation Award</h3>

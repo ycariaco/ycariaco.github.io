@@ -1,0 +1,660 @@
+<style>
+/* ============================================================
+   Shared styling for the research-stream pages
+   (metabolic, environmental, infectious, proteomics, metabolomics)
+   Scoped to .rp so nothing leaks into the rest of the site.
+   ============================================================ */
+
+.rp {
+  --rp-pink: var(--global-theme-color, #f92080);
+  --rp-ink: var(--global-text-color, #1f2937);
+  --rp-soft: color-mix(in srgb, var(--rp-pink) 8%, transparent);
+  --rp-softer: color-mix(in srgb, var(--rp-pink) 4%, transparent);
+  --rp-line: color-mix(in srgb, var(--rp-pink) 28%, transparent);
+  --rp-card: var(--global-card-bg-color, #ffffff);
+  --rp-muted: var(--global-text-color-light, #6b7280);
+
+  font-size: 1.22rem;
+  line-height: 1.75;
+  display: flow-root;
+}
+
+.rp p {
+  margin: 0 0 1.2rem 0;
+}
+
+/* ---------- Lede ---------- */
+
+.rp .rp-lede {
+  font-size: 1.38rem;
+  line-height: 1.6;
+  font-weight: 400;
+  border-left: 4px solid var(--rp-pink);
+  padding: 0.1rem 0 0.1rem 1.1rem;
+  margin: 0 0 1.9rem 0;
+}
+
+/* ---------- Section headings ---------- */
+
+.rp h2 {
+  font-size: 1.62rem;
+  font-weight: 700;
+  margin: 2.6rem 0 1rem 0;
+  padding-bottom: 0.45rem;
+  border-bottom: 2px solid var(--rp-line);
+  line-height: 1.3;
+}
+
+.rp h2:first-of-type {
+  margin-top: 1.6rem;
+}
+
+.rp h3 {
+  font-size: 1.28rem;
+  font-weight: 650;
+  margin: 1.9rem 0 0.7rem 0;
+  line-height: 1.35;
+}
+
+.rp .rp-kicker {
+  display: inline-block;
+  font-size: 0.82rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--rp-pink);
+  margin-bottom: 0.35rem;
+}
+
+/* ---------- Plain-language callout ---------- */
+
+.rp .rp-plain {
+  background: var(--rp-soft);
+  border: 1px solid var(--rp-line);
+  border-radius: 14px;
+  padding: 1.1rem 1.3rem;
+  margin: 1.7rem 0;
+}
+
+.rp .rp-plain > :last-child {
+  margin-bottom: 0;
+}
+
+.rp .rp-plain-label {
+  display: block;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--rp-pink);
+  margin-bottom: 0.4rem;
+}
+
+/* A quieter box for caveats / "what we don't know" */
+.rp .rp-caveat {
+  background: var(--rp-softer);
+  border: 1px dashed var(--rp-line);
+  border-radius: 14px;
+  padding: 1.1rem 1.3rem;
+  margin: 1.7rem 0;
+  font-size: 1.08rem;
+  line-height: 1.65;
+}
+
+.rp .rp-caveat > :last-child {
+  margin-bottom: 0;
+}
+
+/* ---------- Stat tiles ---------- */
+
+.rp .rp-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 14px;
+  margin: 1.8rem 0;
+}
+
+.rp .rp-stat {
+  background: var(--rp-card);
+  border: 1px solid var(--rp-line);
+  border-radius: 14px;
+  padding: 1rem 1.05rem;
+}
+
+.rp .rp-stat-num {
+  display: block;
+  font-size: 1.85rem;
+  font-weight: 750;
+  line-height: 1.1;
+  color: var(--rp-pink);
+  margin-bottom: 0.3rem;
+}
+
+.rp .rp-stat-lab {
+  display: block;
+  font-size: 0.95rem;
+  line-height: 1.45;
+  color: var(--rp-muted);
+}
+
+/* ---------- Figures ---------- */
+
+.rp .rp-fig {
+  margin: 1.9rem auto;
+  width: 100%;
+}
+
+.rp .rp-fig svg,
+.rp .rp-fig img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.rp .rp-fig figcaption {
+  margin-top: 0.6rem;
+  font-size: 0.98rem;
+  line-height: 1.5;
+  color: var(--rp-muted);
+  text-align: left;
+}
+
+.rp .rp-fig-frame {
+  border: 1px solid var(--rp-line);
+  border-radius: 16px;
+  background: var(--rp-card);
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+/* ---------- Interactive card decks ---------- */
+
+.rp .rp-deck {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 14px;
+  margin: 1.8rem 0;
+}
+
+.rp .rp-card {
+  background: var(--rp-card);
+  border: 1px solid var(--rp-line);
+  border-radius: 16px;
+  padding: 1.1rem 1.15rem;
+  transition:
+    transform 0.18s ease,
+    box-shadow 0.18s ease;
+}
+
+.rp .rp-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(31, 41, 55, 0.13);
+}
+
+.rp .rp-card h4 {
+  margin: 0 0 0.45rem 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.rp .rp-card p {
+  margin: 0;
+  font-size: 1.02rem;
+  line-height: 1.6;
+}
+
+.rp .rp-card-tag {
+  display: inline-block;
+  font-size: 0.74rem;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  font-weight: 700;
+  padding: 0.16rem 0.55rem;
+  border-radius: 999px;
+  background: var(--rp-soft);
+  color: var(--rp-pink);
+  margin-bottom: 0.5rem;
+}
+
+/* ---------- Accordion (click to expand) ---------- */
+
+.rp .rp-acc {
+  border: 1px solid var(--rp-line);
+  border-radius: 14px;
+  margin: 0.7rem 0;
+  overflow: hidden;
+  background: var(--rp-card);
+}
+
+.rp .rp-acc > summary {
+  cursor: pointer;
+  padding: 0.95rem 1.15rem;
+  font-weight: 650;
+  font-size: 1.1rem;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  transition: background 0.15s ease;
+}
+
+.rp .rp-acc > summary:hover {
+  background: var(--rp-soft);
+}
+
+.rp .rp-acc > summary::-webkit-details-marker {
+  display: none;
+}
+
+.rp .rp-acc > summary::before {
+  content: "+";
+  flex: 0 0 auto;
+  width: 1.45rem;
+  height: 1.45rem;
+  border-radius: 50%;
+  background: var(--rp-pink);
+  color: #fff;
+  font-weight: 700;
+  font-size: 1rem;
+  line-height: 1.45rem;
+  text-align: center;
+}
+
+.rp .rp-acc[open] > summary::before {
+  content: "\2212";
+}
+
+.rp .rp-acc-body {
+  padding: 0 1.15rem 1.1rem 1.15rem;
+  font-size: 1.08rem;
+  line-height: 1.68;
+}
+
+.rp .rp-acc-body > :last-child {
+  margin-bottom: 0;
+}
+
+/* ---------- Tabs ---------- */
+
+.rp .rp-tabs {
+  margin: 1.8rem 0;
+}
+
+.rp .rp-tablist {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 1rem;
+}
+
+.rp .rp-tab {
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  border: 1px solid var(--rp-line);
+  background: transparent;
+  color: var(--rp-ink);
+  transition: all 0.15s ease;
+}
+
+.rp .rp-tab:hover {
+  background: var(--rp-soft);
+}
+
+.rp .rp-tab[aria-selected="true"] {
+  background: var(--rp-pink);
+  border-color: var(--rp-pink);
+  color: #fff;
+}
+
+.rp .rp-panel[hidden] {
+  display: none;
+}
+
+.rp .rp-panel {
+  border: 1px solid var(--rp-line);
+  border-radius: 16px;
+  padding: 1.2rem 1.3rem;
+  background: var(--rp-card);
+  font-size: 1.08rem;
+  line-height: 1.68;
+}
+
+.rp .rp-panel > :last-child {
+  margin-bottom: 0;
+}
+
+/* ---------- Interactive SVG hotspots ---------- */
+
+.rp .rp-hot {
+  cursor: pointer;
+}
+
+.rp .rp-hot .rp-hot-shape {
+  transition:
+    opacity 0.18s ease,
+    transform 0.18s ease;
+}
+
+.rp .rp-hot:hover .rp-hot-shape,
+.rp .rp-hot.is-on .rp-hot-shape {
+  opacity: 1;
+}
+
+.rp .rp-readout {
+  margin-top: 0.8rem;
+  min-height: 3.4rem;
+  background: var(--rp-soft);
+  border: 1px solid var(--rp-line);
+  border-radius: 12px;
+  padding: 0.85rem 1.05rem;
+  font-size: 1.04rem;
+  line-height: 1.6;
+}
+
+.rp .rp-readout strong {
+  color: var(--rp-pink);
+}
+
+/* ---------- Journey / step strip ---------- */
+
+.rp .rp-steps {
+  counter-reset: rpstep;
+  list-style: none;
+  padding: 0;
+  margin: 1.8rem 0;
+}
+
+.rp .rp-steps > li {
+  position: relative;
+  padding: 0 0 1.35rem 3.1rem;
+  border-left: 2px solid var(--rp-line);
+  margin-left: 1.05rem;
+}
+
+.rp .rp-steps > li:last-child {
+  border-left-color: transparent;
+  padding-bottom: 0;
+}
+
+.rp .rp-steps > li::before {
+  counter-increment: rpstep;
+  content: counter(rpstep);
+  position: absolute;
+  left: -1.1rem;
+  top: -0.15rem;
+  width: 2.15rem;
+  height: 2.15rem;
+  border-radius: 50%;
+  background: var(--rp-pink);
+  color: #fff;
+  font-weight: 700;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.rp .rp-steps h4 {
+  margin: 0 0 0.3rem 0;
+  font-size: 1.12rem;
+  font-weight: 700;
+}
+
+.rp .rp-steps p {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
+/* ---------- Citation superscripts ---------- */
+
+.rp sup a {
+  color: var(--rp-pink);
+  font-weight: 700;
+  text-decoration: none;
+  padding: 0 0.08em;
+}
+
+.rp sup a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Glossary chips ---------- */
+
+.rp .rp-term {
+  border-bottom: 2px dotted var(--rp-pink);
+  cursor: help;
+}
+
+/* ---------- Back link ---------- */
+
+.rp .rp-back {
+  display: inline-block;
+  margin: 2.6rem 0 0 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--rp-pink);
+  text-decoration: none;
+}
+
+.rp .rp-back:hover {
+  text-decoration: underline;
+  color: var(--rp-pink);
+}
+
+/* ---------- References ---------- */
+
+.rp .rp-refs {
+  margin-top: 2.6rem;
+  padding-top: 1.1rem;
+  border-top: 2px solid var(--rp-line);
+}
+
+.rp .rp-refs-title {
+  font-size: 1.12rem;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+}
+
+.rp .rp-refs ol {
+  padding-left: 1.4rem;
+  margin-top: 0.7rem;
+}
+
+.rp .rp-refs li {
+  margin-bottom: 0.72rem;
+  font-size: 0.97rem;
+  line-height: 1.5;
+}
+
+.rp .rp-refs a {
+  color: var(--rp-pink);
+  text-decoration: none;
+}
+
+.rp .rp-refs a:hover {
+  text-decoration: underline;
+  color: var(--rp-pink);
+}
+
+.rp .rp-ourwork {
+  display: inline-block;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-weight: 700;
+  padding: 0.1rem 0.45rem;
+  border-radius: 999px;
+  background: var(--rp-pink);
+  color: #fff;
+  margin-right: 0.4rem;
+  vertical-align: 0.08em;
+}
+
+/* ---------- SVG text defaults ---------- */
+
+.rp .rp-fig svg text {
+  font-family: inherit;
+  fill: var(--rp-ink);
+}
+
+.rp .rp-fig svg .svg-muted {
+  fill: var(--rp-muted);
+}
+
+.rp .rp-fig svg .svg-pink {
+  fill: var(--rp-pink);
+}
+
+/* ---------- Motion / dark-mode care ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .rp * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+html[data-theme="dark"] .rp .rp-card:hover {
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
+}
+
+html[data-theme="dark"] .rp .rp-fig-frame,
+html[data-theme="dark"] .rp .rp-fig .rp-plate {
+  background: #ffffff;
+}
+
+/* Figures are drawn on a white plate so the diagrams keep their
+   contrast in dark mode; their labels stay dark on that plate. */
+.rp .rp-fig .rp-plate text {
+  fill: #1f2937;
+}
+
+.rp .rp-fig .rp-plate text.svg-muted {
+  fill: #6b7280;
+}
+
+.rp .rp-fig .rp-plate text.svg-pink {
+  fill: #d81b73;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 900px) {
+  .rp {
+    font-size: 1.1rem;
+    line-height: 1.7;
+  }
+
+  .rp .rp-lede {
+    font-size: 1.2rem;
+  }
+
+  .rp h2 {
+    font-size: 1.4rem;
+  }
+
+  .rp .rp-stat-num {
+    font-size: 1.55rem;
+  }
+
+  .rp .rp-deck {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+
+<script>
+  /* Shared behaviour for the research-stream pages: pill tabs and
+     clickable SVG hotspots. Everything is scoped to .rp containers. */
+  (function () {
+    function initTabs(root) {
+      root.querySelectorAll('.rp-tabs').forEach(function (group) {
+        var tabs = Array.prototype.slice.call(group.querySelectorAll('.rp-tab'));
+        var panels = Array.prototype.slice.call(group.querySelectorAll('.rp-panel'));
+        if (!tabs.length) return;
+
+        function select(i) {
+          tabs.forEach(function (t, j) {
+            t.setAttribute('aria-selected', String(j === i));
+            t.setAttribute('tabindex', j === i ? '0' : '-1');
+          });
+          panels.forEach(function (p, j) {
+            p.hidden = j !== i;
+          });
+        }
+
+        tabs.forEach(function (t, i) {
+          t.addEventListener('click', function () {
+            select(i);
+          });
+          t.addEventListener('keydown', function (e) {
+            var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+            if (!d) return;
+            e.preventDefault();
+            var n = (i + d + tabs.length) % tabs.length;
+            tabs[n].focus();
+            select(n);
+          });
+        });
+
+        select(0);
+      });
+    }
+
+    function initHotspots(root) {
+      root.querySelectorAll('[data-rp-hotgroup]').forEach(function (group) {
+        var readout = document.getElementById(group.dataset.rpHotgroup);
+        var spots = Array.prototype.slice.call(group.querySelectorAll('.rp-hot'));
+        if (!readout || !spots.length) return;
+
+        var initial = readout.innerHTML;
+
+        function show(spot) {
+          spots.forEach(function (s) {
+            s.classList.toggle('is-on', s === spot);
+          });
+          readout.innerHTML = spot.dataset.rpText || initial;
+        }
+
+        spots.forEach(function (spot) {
+          spot.setAttribute('tabindex', '0');
+          spot.setAttribute('role', 'button');
+          spot.addEventListener('mouseenter', function () {
+            show(spot);
+          });
+          spot.addEventListener('focus', function () {
+            show(spot);
+          });
+          spot.addEventListener('click', function () {
+            show(spot);
+          });
+          spot.addEventListener('keydown', function (e) {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              show(spot);
+            }
+          });
+        });
+      });
+    }
+
+    function boot() {
+      document.querySelectorAll('.rp').forEach(function (root) {
+        initTabs(root);
+        initHotspots(root);
+      });
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', boot);
+    } else {
+      boot();
+    }
+  })();
+</script>

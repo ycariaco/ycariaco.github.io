@@ -39,6 +39,16 @@ nav_order: 7
   </div>
 
   <div class="news-item">
+    <div class="news-date">December 2026</div>
+    <div class="news-content">
+      <h3>Felicia-Ann Receives a Guy-Marier-Bell Scholarship</h3>
+      <p>
+        Congratulations to Felicia-Ann on receiving a Guy-Marier-Bell Scholarship from the Fondation de l&rsquo;UQAM!
+      </p>
+    </div>
+  </div>
+
+  <div class="news-item">
     <div class="news-date">November 2026</div>
     <div class="news-content">
       <h3>Elisabeth Wins a Best Poster Presentation Award</h3>

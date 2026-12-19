@@ -11,16 +11,6 @@ nav_order: 7
 <div class="news-container">
 
   <div class="news-item">
-    <div class="news-date">January 2027</div>
-    <div class="news-content">
-      <h3>Mounia Starts Her Master's</h3>
-      <p>
-        Mounia Saaiou begins her Master's in Biochemistry at UQAM. Welcome, Mounia!
-      </p>
-    </div>
-  </div>
-
-  <div class="news-item">
     <div class="news-date">December 2026</div>
     <div class="news-content">
       <h3>Noël Cookie Decorating</h3>
@@ -41,6 +31,16 @@ nav_order: 7
           </figcaption>
         </figure>
       </div>
+    </div>
+  </div>
+
+  <div class="news-item">
+    <div class="news-date">January 2027</div>
+    <div class="news-content">
+      <h3>Mounia Starts Her Master's</h3>
+      <p>
+        Mounia Saaiou begins her Master's in Biochemistry at UQAM. Welcome, Mounia!
+      </p>
     </div>
   </div>
 

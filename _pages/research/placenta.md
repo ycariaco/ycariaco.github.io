@@ -5,10 +5,10 @@ permalink: /research/placenta/
 nav: false
 ---
 
+{% include research_page.liquid %}
+
 <style>
 .placenta-page {
-  font-size: 1.3rem;
-  line-height: 1.8;
   width: 100%;
   display: flow-root;
 
@@ -21,18 +21,7 @@ nav: false
   --pl-figure-bg: #ffe9f2;
 }
 
-.placenta-page p {
-  margin: 0 0 1.25rem 0;
-  color: var(--pl-text);
-}
 
-.placenta-page h2 {
-  margin-top: 1.9rem;
-  margin-bottom: 0.85rem;
-  font-size: 1.65rem;
-  line-height: 1.35;
-  color: var(--pl-theme);
-}
 
 .placenta-page .placenta-callout {
   border-left: 5px solid var(--pl-border);
@@ -162,50 +151,13 @@ nav: false
   background: rgba(242, 161, 195, 0.05);
 }
 
-.placenta-page .references {
-  clear: both;
-  margin-top: 2rem;
-  padding-top: 0.5rem;
-  color: var(--pl-theme) !important;
-}
 
-.placenta-page .references strong {
-  display: block;
-  font-size: 1.2rem;
-  margin-bottom: 0.6rem;
-  color: var(--pl-theme) !important;
-}
 
-.placenta-page .ref-list {
-  padding-left: 1.4rem;
-  margin-top: 0.75rem;
-  color: var(--pl-theme) !important;
-}
 
-.placenta-page .ref-list li {
-  margin-bottom: 0.8rem;
-  font-size: 1rem;
-  line-height: 1.5;
-  color: var(--pl-theme) !important;
-}
 
-.placenta-page .ref-list li::marker {
-  color: var(--pl-theme) !important;
-}
 
-.placenta-page .references a,
-.placenta-page .references a:visited,
-.placenta-page .references em {
-  color: var(--pl-theme) !important;
-}
 
-.placenta-page .references a {
-  text-decoration: none;
-}
 
-.placenta-page .references a:hover {
-  text-decoration: underline;
-}
 
 /* Dark/night mode protection */
 html[data-theme="dark"] .placenta-page,
@@ -230,8 +182,6 @@ body[data-theme="dark"] .placenta-page,
 
 @media (max-width: 900px) {
   .placenta-page {
-    font-size: 1.15rem;
-    line-height: 1.7;
   }
 
   .placenta-page .question-grid {
@@ -251,15 +201,12 @@ body[data-theme="dark"] .placenta-page,
     font-size: 0.95rem;
   }
 
-  .placenta-page .ref-list li {
-    font-size: 0.95rem;
-  }
 }
 </style>
 
-<div class="placenta-page">
+<div class="placenta-page rp">
 
-  <p>The placenta is a temporary, fetal-derived organ that supports pregnancy by connecting maternal physiology with fetal development. It is not simply a barrier. It senses changes in the maternal environment and adjusts transport, vascular, endocrine, and immune functions that help regulate fetal growth.</p>
+  <p class="rp-lede">The placenta is a temporary, fetal-derived organ that supports pregnancy by connecting maternal physiology with fetal development. It is not simply a barrier. It senses changes in the maternal environment and adjusts transport, vascular, endocrine, and immune functions that help regulate fetal growth.</p>
 
   <p>In the Cariaco Lab, we study the placenta as an active biological interface. We ask how maternal signals such as metabolism, inflammation, oxygenation, medications, and environmental exposures reshape placental structure and function. This interface relies on specialized cell layers, such as the syncytiotrophoblast, which is in direct contact with maternal blood, and immune residents like Hofbauer cells that help maintain a healthy environment.</p>
 
@@ -371,8 +318,10 @@ body[data-theme="dark"] .placenta-page,
 
   <p>To answer these questions, our lab bridges classic placental histology with computational pathology. We design automated digital pipelines alongside molecular profiling approaches to connect tissue architecture, cellular organization, and biological function.</p>
 
-  <div class="references" id="references">
-    <strong>References</strong>
+  <a class="rp-back" href="{{ '/projects/' | relative_url }}">&larr; Back to research streams</a>
+
+<div class="rp-refs" id="references">
+    <div class="rp-refs-title">References</div>
     <ol class="ref-list">
       <li>
         <a href="https://doi.org/10.1016/j.rbmo.2015.10.005" target="_blank" rel="noopener">

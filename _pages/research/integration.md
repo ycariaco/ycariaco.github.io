@@ -5,10 +5,10 @@ permalink: /research/integration/
 nav: false
 ---
 
+{% include research_page.liquid %}
+
 <style>
 .multiomics-page {
-  font-size: 1.3rem;
-  line-height: 1.8;
   width: 100%;
   display: flow-root;
 
@@ -22,18 +22,7 @@ nav: false
   --mo-figure-bg: #ffe9f2;
 }
 
-.multiomics-page p {
-  margin: 0 0 1.25rem 0;
-  color: var(--mo-text);
-}
 
-.multiomics-page h2 {
-  margin-top: 1.8rem;
-  margin-bottom: 0.8rem;
-  font-size: 1.65rem;
-  line-height: 1.35;
-  color: var(--mo-theme);
-}
 
 .multiomics-page .omics-figure-center {
   clear: both;
@@ -216,50 +205,13 @@ nav: false
   margin-bottom: 0.25rem;
 }
 
-.multiomics-page .references {
-  clear: both;
-  margin-top: 2rem;
-  padding-top: 0.5rem;
-  color: var(--mo-theme) !important;
-}
 
-.multiomics-page .references strong {
-  display: block;
-  font-size: 1.2rem;
-  margin-bottom: 0.6rem;
-  color: var(--mo-theme) !important;
-}
 
-.multiomics-page .ref-list {
-  padding-left: 1.4rem;
-  margin-top: 0.75rem;
-  color: var(--mo-theme) !important;
-}
 
-.multiomics-page .ref-list li {
-  margin-bottom: 0.8rem;
-  font-size: 1rem;
-  line-height: 1.5;
-  color: var(--mo-theme) !important;
-}
 
-.multiomics-page .ref-list li::marker {
-  color: var(--mo-theme) !important;
-}
 
-.multiomics-page .references a,
-.multiomics-page .references a:visited,
-.multiomics-page .references em {
-  color: var(--mo-theme) !important;
-}
 
-.multiomics-page .references a {
-  text-decoration: none;
-}
 
-.multiomics-page .references a:hover {
-  text-decoration: underline;
-}
 
 /* Dark/night mode protection */
 html[data-theme="dark"] .multiomics-page,
@@ -365,8 +317,6 @@ body[data-theme="dark"] .multiomics-page .omics-layer.layer-spatial,
 
 @media (max-width: 900px) {
   .multiomics-page {
-    font-size: 1.15rem;
-    line-height: 1.7;
   }
 
   .multiomics-page .omics-figure-center {
@@ -390,15 +340,12 @@ body[data-theme="dark"] .multiomics-page .omics-layer.layer-spatial,
     grid-template-columns: 1fr;
   }
 
-  .multiomics-page .ref-list li {
-    font-size: 0.95rem;
-  }
 }
 </style>
 
-<div class="multiomics-page">
+<div class="multiomics-page rp">
 
-  <p>Multi-omics integration brings together different layers of biological information to understand how a system works as a whole. In placental biology, no single dataset can fully explain function. Gene expression may show that a pathway is activated, proteomics can reveal whether this signal is translated into protein changes, metabolomics can capture the biochemical state of the tissue, and spatial histology can show where these changes occur within placental architecture.</p>
+  <p class="rp-lede">Multi-omics integration brings together different layers of biological information to understand how a system works as a whole. In placental biology, no single dataset can fully explain function. Gene expression may show that a pathway is activated, proteomics can reveal whether this signal is translated into protein changes, metabolomics can capture the biochemical state of the tissue, and spatial histology can show where these changes occur within placental architecture.</p>
 
   <figure class="omics-figure-center" aria-label="Multi-omics integration schematic">
     <img
@@ -493,8 +440,10 @@ body[data-theme="dark"] .multiomics-page .omics-layer.layer-spatial,
 
   <p>The final goal is to build interpretable models of placental function. Instead of treating transcriptomics, proteomics, metabolomics, and histology as separate datasets, we use them as complementary views of the same biological process. This allows us to identify candidate mechanisms, generate testable hypotheses, and better understand how the placenta adapts, compensates, or fails in response to maternal exposures.</p>
 
-  <div class="references" id="references">
-    <strong>References</strong>
+  <a class="rp-back" href="{{ '/projects/' | relative_url }}">&larr; Back to research streams</a>
+
+<div class="rp-refs" id="references">
+    <div class="rp-refs-title">References</div>
     <ol class="ref-list">
       <li>
         <a href="https://doi.org/10.1186/s13059-017-1215-1" target="_blank" rel="noopener">

@@ -5,24 +5,15 @@ permalink: /research/psychoactive/
 nav: false
 ---
 
+{% include research_page.liquid %}
+
 <style>
 .psychoactive-page {
-  font-size: 1.3rem;
-  line-height: 1.8;
   width: 100%;
   display: flow-root;
 }
 
-.psychoactive-page p {
-  margin: 0 0 1.25rem 0;
-}
 
-.psychoactive-page h2 {
-  margin-top: 1.8rem;
-  margin-bottom: 0.8rem;
-  font-size: 1.65rem;
-  line-height: 1.35;
-}
 
 .psychoactive-page .axis-callout {
   border-left: 5px solid #f2a1c3;
@@ -67,52 +58,13 @@ nav: false
 }
 
 /* References */
-.psychoactive-page .references {
-  clear: both;
-  margin-top: 2rem;
-  padding-top: 0.5rem;
-  color: var(--global-theme-color, #e83e8c) !important;
-}
 
-.psychoactive-page .references strong {
-  display: block;
-  font-size: 1.2rem;
-  margin-bottom: 0.6rem;
-  color: var(--global-theme-color, #e83e8c) !important;
-}
 
-.psychoactive-page .ref-list {
-  padding-left: 1.4rem;
-  margin-top: 0.75rem;
-  color: var(--global-theme-color, #e83e8c) !important;
-}
 
-.psychoactive-page .ref-list li {
-  margin-bottom: 0.8rem;
-  font-size: 1rem;
-  line-height: 1.5;
-  color: var(--global-theme-color, #e83e8c) !important;
-}
 
-.psychoactive-page .ref-list li::marker {
-  color: var(--global-theme-color, #e83e8c) !important;
-}
 
-.psychoactive-page .references a,
-.psychoactive-page .references a:visited,
-.psychoactive-page .references em,
-.psychoactive-page .references span {
-  color: var(--global-theme-color, #e83e8c) !important;
-}
 
-.psychoactive-page .references a {
-  text-decoration: none;
-}
 
-.psychoactive-page .references a:hover {
-  color: var(--global-theme-color, #e83e8c) !important;
-  text-decoration: underline;
-}
 
 /* Dark/night mode protection */
 html[data-theme="dark"] .psychoactive-page .axis-callout,
@@ -145,8 +97,6 @@ body[data-theme="dark"] .psychoactive-page .axis-callout strong,
 
 @media (max-width: 900px) {
   .psychoactive-page {
-    font-size: 1.15rem;
-    line-height: 1.7;
   }
 
   .psychoactive-page .axis-figure-center {
@@ -154,15 +104,12 @@ body[data-theme="dark"] .psychoactive-page .axis-callout strong,
     margin: 1.25rem auto 1.6rem auto;
   }
 
-  .psychoactive-page .ref-list li {
-    font-size: 0.95rem;
-  }
 }
 </style>
 
-<div class="psychoactive-page">
+<div class="psychoactive-page rp">
 
-  <p>Substance use during pregnancy is often complex, and many pregnancies affected by opioid exposure also involve exposure to other substances, including cannabis. However, we still know relatively little about how these drugs interact during development or how combined exposure may shape the fetal brain.</p>
+  <p class="rp-lede">Substance use during pregnancy is often complex, and many pregnancies affected by opioid exposure also involve exposure to other substances, including cannabis. However, we still know relatively little about how these drugs interact during development or how combined exposure may shape the fetal brain.</p>
 
   <figure class="axis-figure-center" aria-label="Placenta–brain axis schematic">
     <img
@@ -188,8 +135,10 @@ body[data-theme="dark"] .psychoactive-page .axis-callout strong,
 
   <p>Ultimately, this work seeks to generate knowledge that can inform prenatal care, patient counseling, and public health approaches. By connecting placental biology with fetal brain development and later behavior, this project may help explain why some exposed offspring are more vulnerable to neurodevelopmental impairments and identify biological pathways that could be targeted for future intervention.</p>
 
-  <div class="references" id="references">
-    <strong>References</strong>
+  <a class="rp-back" href="{{ '/projects/' | relative_url }}">&larr; Back to research streams</a>
+
+<div class="rp-refs" id="references">
+    <div class="rp-refs-title">References</div>
     <ol class="ref-list">
       <li id="ref-1">
         <a href="https://www.cdc.gov/pregnancy/during/polysubstance-use.html" target="_blank" rel="noopener">

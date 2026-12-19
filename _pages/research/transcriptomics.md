@@ -5,27 +5,16 @@ permalink: /research/transcriptomics/
 nav: false
 ---
 
+{% include research_page.liquid %}
+
 <style>
 .transcriptomics-page {
-  font-size: 1.3rem;
-  line-height: 1.8;
   width: 100%;
   display: flow-root;
 }
 
-.transcriptomics-page p {
-  margin: 0 0 1.25rem 0;
-}
 
-.transcriptomics-page h2 {
-  clear: both;
-  margin: 2.25rem 0 1rem;
-}
 
-.transcriptomics-page h3 {
-  margin: 1.65rem 0 0.65rem;
-  color: var(--global-theme-color, #e83e8c);
-}
 
 .transcriptomics-page .content-figure {
   box-sizing: border-box;
@@ -68,13 +57,8 @@ nav: false
 
 @media (max-width: 900px) {
   .transcriptomics-page {
-    font-size: 1.15rem;
-    line-height: 1.7;
   }
 
-  .transcriptomics-page h2 {
-    margin-top: 1.9rem;
-  }
 
   .transcriptomics-page .figure-full-width {
     width: 100%;
@@ -89,9 +73,9 @@ nav: false
 }
 </style>
 
-<div class="transcriptomics-page">
+<div class="transcriptomics-page rp">
 
-  <p>Transcriptomics is the study of RNA molecules produced by cells and tissues. Together, these molecules form the <strong>transcriptome</strong>. The transcriptome shows which genes are being used when a sample is collected and how strongly they are expressed.</p>
+  <p class="rp-lede">Transcriptomics is the study of RNA molecules produced by cells and tissues. Together, these molecules form the <strong>transcriptome</strong>. The transcriptome shows which genes are being used when a sample is collected and how strongly they are expressed.</p>
 
   <p>Nearly every cell contains the same DNA, but cells use different parts of it. A trophoblast, an endothelial cell, and an immune cell have distinct functions because they express different sets of genes. Measuring RNA allows researchers to study these differences and to see how cells change during development, normal physiology, and disease.</p>
 
@@ -218,5 +202,7 @@ nav: false
   <p>Transcriptomics provides access to this hidden layer of placental biology. Bulk sequencing describes the overall tissue response, single-cell sequencing separates intact cell populations, single-nucleus sequencing improves access to frozen tissue and multinucleated trophoblast, and spatial transcriptomics shows where those responses occur.</p>
 
   <p>Together with experimental validation, these approaches help explain how placental cells develop, communicate, and maintain essential functions. They also provide a clearer basis for studying how placental dysfunction contributes to pregnancy complications and developmental health.</p>
+
+<a class="rp-back" href="{{ '/projects/' | relative_url }}">&larr; Back to research streams</a>
 
 </div>

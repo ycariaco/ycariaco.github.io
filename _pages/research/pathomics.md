@@ -5,17 +5,14 @@ permalink: /research/pathomics/
 nav: false
 ---
 
+{% include research_page.liquid %}
+
 <style>
 .pathomics-page {
-  font-size: 1.3rem;
-  line-height: 1.8;
   width: 100%;
   display: flow-root; /* keeps floats inside the container */
 }
 
-.pathomics-page p {
-  margin: 0 0 1.25rem 0;
-}
 
 .pathomics-page .content-figure {
   width: clamp(280px, 30vw, 420px);
@@ -88,31 +85,12 @@ nav: false
   text-align: center;
 }
 
-.pathomics-page .ref-list {
-  padding-left: 1.4rem;
-  margin-top: 0.75rem;
-}
 
-.pathomics-page .ref-list li {
-  margin-bottom: 0.8rem;
-  font-size: 1rem;
-  line-height: 1.5;
-}
 
-.pathomics-page .ref-list a {
-  color: var(--global-theme-color, #e83e8c);
-  text-decoration: none;
-}
 
-.pathomics-page .ref-list a:hover {
-  color: var(--global-theme-color, #e83e8c);
-  text-decoration: underline;
-}
 
 @media (max-width: 900px) {
   .pathomics-page {
-    font-size: 1.15rem;
-    line-height: 1.7;
   }
 
   .pathomics-page .content-figure {
@@ -128,15 +106,12 @@ nav: false
     margin: 1.25rem auto 1.5rem auto;
   }
 
-  .pathomics-page .ref-list li {
-    font-size: 0.95rem;
-  }
 }
 </style>
 
-<div class="pathomics-page">
+<div class="pathomics-page rp">
 
-  <p>Pathomics refers to the high-throughput quantitative analysis of digital histopathology images, typically whole-slide images, to extract measurable information about tissue architecture, cell morphology, texture, and spatial organization. By transforming placental histology into structured quantitative data, pathomics complements conventional microscopy and enables more reproducible and scalable assessment of placental structure and disease. This is particularly valuable for the placenta, an organ characterized by marked spatial heterogeneity and dynamic changes across gestation.</p>
+  <p class="rp-lede">Pathomics refers to the high-throughput quantitative analysis of digital histopathology images, typically whole-slide images, to extract measurable information about tissue architecture, cell morphology, texture, and spatial organization. By transforming placental histology into structured quantitative data, pathomics complements conventional microscopy and enables more reproducible and scalable assessment of placental structure and disease. This is particularly valuable for the placenta, an organ characterized by marked spatial heterogeneity and dynamic changes across gestation.</p>
 
   <!-- FIGURE 1: Overview schematic -->
   <figure class="content-figure figure-full-width figure-pink">
@@ -168,8 +143,10 @@ nav: false
 
   <p>Together, these studies suggest that placental pathomics can improve diagnostic reproducibility, reveal subtle disease-associated morphology, and support biomarker discovery, although broader validation and standardization are still needed for routine clinical implementation.</p>
 
-<strong>References</strong>
+<a class="rp-back" href="{{ '/projects/' | relative_url }}">&larr; Back to research streams</a>
 
+<div class="rp-refs" id="references">
+  <div class="rp-refs-title">References</div>
   <ol class="ref-list">
     <li>
       <a href="https://www.nature.com/articles/s41540-023-00301-9" target="_blank" rel="noopener">
@@ -214,5 +191,6 @@ nav: false
     </li>
 
   </ol>
+</div>
 
 </div>
